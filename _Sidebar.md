@@ -1,2 +1,2 @@
-### [Home]()
+### [Home](/)
 ### [Pause Menu](Pause-Menu)
