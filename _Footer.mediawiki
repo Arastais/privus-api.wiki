@@ -1,1 +1,0 @@
-Please do not edit this wiki repo directly. Edit the 'docs' folder of the main repo instead.
