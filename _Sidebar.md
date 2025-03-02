@@ -1,2 +1,2 @@
-### [Home](Home.md)
-### [Pause Menu](Pause-Menu/Pause-Menu.md)
+### [Home]()
+### [Pause Menu](Pause-Menu)
