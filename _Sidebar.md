@@ -1,4 +1,4 @@
-### [Home](/)
+### [Home](Home)
 
 ### Global
 * [**Mod Options**](Global#mod-options)
@@ -6,14 +6,7 @@
 * [**Instances**](Global#instances)
 
 ### Components
-* [**Main Menu**](Main-Menu/Main-Menu.md)
-    * [**Additional Content**]()
-    * [**Mods Content**]()
-* [**Pause Menu**]()
-
-
-### [Home]()
-### [Main Menu]()
-* [**Additional Content**]()
-* [**Mods Content**]()
-### [Pause Menu]()
+* [**Main Menu**](Main-Menu)
+    * [**Additional Content**](Additional-Content)
+    * [**Mods Content**](Mods-Content)
+* [**Pause Menu**](Pause-Menu)
