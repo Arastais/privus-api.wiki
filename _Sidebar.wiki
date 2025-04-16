@@ -1,7 +1,13 @@
 ==== [[Home]] ====
 <br>
-==== [[Main Menu]] ====
-===== * [[Additional Content]] =====
-===== * [[Mods Content]] =====
+==== [[Global]] ====
+===== * [[Global#Mod Options|Mod Options]] =====
+===== * [[Global#Default Functions|Default Functions]] =====
+===== * [[Global#Instances|Instances]] =====
+===== * [[Global#Data Members|Data Members]] =====
 <br>
-==== [[Pause Menu]] ====
+==== Components ====
+===== * [[Main Menu]] =====
+===== ** [[Additional Content]] =====
+===== ** [[Mods Content]] =====
+===== * [[Pause Menu]] =====
